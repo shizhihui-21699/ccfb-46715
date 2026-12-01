@@ -1,0 +1,78 @@
+{
+  "case_daiquiri_shake": {
+    "name": "case_daiquiri_shake",
+    "ingredients": [
+      { "id": 1, "name": "白朗姆", "category": "spirit", "abv": 0.4, "sugar_g_per_100ml": 0, "acid_g_per_100ml": 0, "density_g_ml": 0.95, "default_temp_c": 20 },
+      { "id": 2, "name": "青柠汁", "category": "juice", "abv": 0, "sugar_g_per_100ml": 1.5, "acid_g_per_100ml": 6.0, "density_g_ml": 1.03, "default_temp_c": 4 },
+      { "id": 3, "name": "单糖浆", "category": "syrup", "abv": 0, "is_syrup": 1, "syrup_ratio_sugar": 1, "syrup_ratio_water": 1, "acid_g_per_100ml": 0, "default_temp_c": 20 }
+    ],
+    "items": [
+      { "ingredient_id": 1, "amount": 60, "unit": "ml" },
+      { "ingredient_id": 2, "amount": 22.5, "unit": "ml" },
+      { "ingredient_id": 3, "amount": 15, "unit": "ml" }
+    ],
+    "recipe": { "technique": "shake", "glass_capacity_ml": 180, "on_rocks": false }
+  },
+  "case_old_fashioned_stir_with_dash": {
+    "name": "case_old_fashioned_stir_with_dash",
+    "ingredients": [
+      { "id": 1, "name": "波本", "category": "spirit", "abv": 0.45, "sugar_g_per_100ml": 0, "acid_g_per_100ml": 0, "density_g_ml": 0.95, "default_temp_c": 20 },
+      { "id": 2, "name": "单糖浆", "category": "syrup", "abv": 0, "is_syrup": 1, "syrup_ratio_sugar": 1, "syrup_ratio_water": 1, "acid_g_per_100ml": 0, "default_temp_c": 20 },
+      { "id": 3, "name": "苦精", "category": "bitters", "abv": 0.447, "sugar_g_per_100ml": 2, "acid_g_per_100ml": 0, "density_g_ml": 0.98, "default_temp_c": 20 },
+      { "id": 4, "name": "艾碧斯", "category": "spirit", "abv": 0.68, "sugar_g_per_100ml": 0, "acid_g_per_100ml": 0, "density_g_ml": 0.92, "default_temp_c": 20 }
+    ],
+    "items": [
+      { "ingredient_id": 1, "amount": 60, "unit": "ml" },
+      { "ingredient_id": 2, "amount": 7.5, "unit": "ml" },
+      { "ingredient_id": 3, "amount": 3, "unit": "dash" },
+      { "ingredient_id": 4, "amount": 2, "unit": "spray" }
+    ],
+    "recipe": { "technique": "stir", "glass_capacity_ml": 300, "on_rocks": true }
+  },
+  "case_whiskey_sour_piece_and_temp": {
+    "name": "case_whiskey_sour_piece_and_temp",
+    "ingredients": [
+      { "id": 1, "name": "波本", "category": "spirit", "abv": 0.45, "sugar_g_per_100ml": 0, "acid_g_per_100ml": 0, "density_g_ml": 0.95, "default_temp_c": 20 },
+      { "id": 2, "name": "柠檬汁", "category": "juice", "abv": 0, "sugar_g_per_100ml": 2, "acid_g_per_100ml": 5, "density_g_ml": 1.03, "default_temp_c": 4 },
+      { "id": 3, "name": "浓糖浆", "category": "syrup", "abv": 0, "is_syrup": 1, "syrup_ratio_sugar": 2, "syrup_ratio_water": 1, "acid_g_per_100ml": 0, "default_temp_c": 20 },
+      { "id": 4, "name": "蛋清", "category": "dairy", "abv": 0, "sugar_g_per_100ml": 0, "acid_g_per_100ml": 0, "density_g_ml": 1.03, "default_temp_c": 4 }
+    ],
+    "items": [
+      { "ingredient_id": 1, "amount": 60, "unit": "ml" },
+      { "ingredient_id": 2, "amount": 30, "unit": "ml", "temp_override": 2 },
+      { "ingredient_id": 3, "amount": 20, "unit": "ml" },
+      { "ingredient_id": 4, "amount": 1, "unit": "piece" }
+    ],
+    "recipe": { "technique": "shake", "glass_capacity_ml": 300, "on_rocks": false }
+  },
+  "case_gin_tonic_build_over_capacity": {
+    "name": "case_gin_tonic_build_over_capacity",
+    "ingredients": [
+      { "id": 1, "name": "金酒", "category": "spirit", "abv": 0.4, "sugar_g_per_100ml": 0, "acid_g_per_100ml": 0, "density_g_ml": 0.95, "default_temp_c": 20 },
+      { "id": 2, "name": "汤力水", "category": "mixer", "abv": 0, "sugar_g_per_100ml": 8, "acid_g_per_100ml": 0, "density_g_ml": 1.03, "default_temp_c": 4 },
+      { "id": 3, "name": "青柠汁", "category": "juice", "abv": 0, "sugar_g_per_100ml": 1.5, "acid_g_per_100ml": 6, "density_g_ml": 1.03, "default_temp_c": 4 }
+    ],
+    "items": [
+      { "ingredient_id": 1, "amount": 45, "unit": "ml" },
+      { "ingredient_id": 2, "amount": 120, "unit": "ml" },
+      { "ingredient_id": 3, "amount": 7.5, "unit": "ml" }
+    ],
+    "recipe": { "technique": "build", "glass_capacity_ml": 150, "on_rocks": true }
+  },
+  "case_mass_unit_and_custom_settings": {
+    "name": "case_mass_unit_and_custom_settings",
+    "ingredients": [
+      { "id": 1, "name": "蜂蜜", "category": "syrup", "abv": 0, "sugar_g_per_100ml": 80, "acid_g_per_100ml": 0, "density_g_ml": 1.42, "default_temp_c": 20 },
+      { "id": 2, "name": "朗姆", "category": "spirit", "abv": 0.4, "sugar_g_per_100ml": 0, "acid_g_per_100ml": 0, "density_g_ml": 0.95, "default_temp_c": 20 }
+    ],
+    "items": [
+      { "ingredient_id": 1, "amount": 14.2, "unit": "g" },
+      { "ingredient_id": 2, "amount": 50, "unit": "ml" }
+    ],
+    "recipe": { "technique": "build", "glass_capacity_ml": 0, "on_rocks": false },
+    "settings": {
+      "units": { "dash_ml": 0.35, "spray_ml": 0.12, "piece_ml": 25 },
+      "techniques": { "build": { "target_temp": 2, "extra_melt": 0.07 } }
+    }
+  }
+}
